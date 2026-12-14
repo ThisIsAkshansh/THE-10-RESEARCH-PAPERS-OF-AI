@@ -1,0 +1,6 @@
+{
+  "name": "Ten Papers That Made AI",
+  "description": "A descriptive 11-minute Hinglish conceptual video lecture covering all 10 foundational AI papers with animated graphs, simulations, and voiceover.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
